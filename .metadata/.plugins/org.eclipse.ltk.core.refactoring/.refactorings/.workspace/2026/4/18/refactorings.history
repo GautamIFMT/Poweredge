@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;ADC - PWM VARY&apos; to &apos;test_1&apos;" description="Rename resource &apos;ADC - PWM VARY&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/ADC - PWM VARY" name="test_1" stamp="1777290922550" updateReferences="true"/>
+</session>
